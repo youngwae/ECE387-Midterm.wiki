@@ -1,0 +1,1 @@
+There is some original code that I needed to reference in order to get the arduino to interface with the ultrasonic sensor. That code can be viewed [here](http://howtomechatronics.com/tutorials/arduino/ultrasonic-sensor-hc-sr04/).
